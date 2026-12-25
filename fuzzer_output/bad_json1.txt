@@ -1,0 +1,1 @@
+{"len": -12, "input": "AAAABBBBCCCC", "more_data": ["a", "bb"], "X_90915": NaN, "X_54107": NaN, "X_42090": Infinity, "X_54504": Infinity}
